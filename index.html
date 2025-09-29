@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hospital San Martín - Inicio</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Página principal del Hospital San Martín. Información de emergencias, turnos, especialidades y contacto.">
+</head>
+<body>
+  <header class="site-header" role="banner">
+   
+ <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Hospital San Martín - ir al inicio">
+         <img src="Logo.jpg"  alt="Logotipo Hospital San Martín" width="500px" height="500px" class="logo">
+ <div class="brand-text">
+          <h1>Hospital San Martín</h1>
+          <p class="tag">Cuidado cercano — Atención 24/7</p>
+        </div>
+      </a>
+
+      <nav class="main-nav" role="navigation" aria-label="Menú principal">
+        <button id="nav-toggle" aria-expanded="false" aria-controls="nav-list">☰</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#turnos">Turnos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#turnos" class="btn btn-primary">Pedir turno</a>
+        <a href="tel:+541112345678" class="btn btn-emergency">Emergencia 24/7</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h2>Atención integral y humana</h2>
+          <p>Equipo médico multidisciplinario, tecnología de vanguardia y atención 24 horas para vos y tu familia.</p>
+          <div class="hero-actions">
+            <a href="#turnos" class="btn btn-primary">Solicitar turno</a>
+            <a href="#especialidades" class="btn btn-secondary">Ver especialidades</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <img src="hero-placeholder.jpg" alt="Médicos atendiendo a una paciente"/>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="container servicios">
+      <h3>Nuestros servicios</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Guardia 24hs</h4>
+          <p>Atención de urgencias y emergencias con triage rápido.</p>
+        </article>
+        <article class="card">
+          <h4>Consultorios Externos</h4>
+          <p>Turnos programados con distintas especialidades médicas.</p>
+        </article>
+        <article class="card">
+          <h4>Imagenología</h4>
+          <p>Tomografía, radiología y ecografías con equipos digitales.</p>
+        </article>
+        <article class="card">
+          <h4>Laboratorio</h4>
+          <p>Análisis clínicos disponibles con resultados en 24-48 hrs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="especialidades" class="container especialidades">
+      <h3>Especialidades</h3>
+      <ul class="list-specialties" aria-label="Listado de especialidades">
+        <li>Cardiología</li>
+        <li>Pediatría</li>
+        <li>Traumatología</li>
+        <li>Ginecología y Obstetricia</li>
+        <li>Oncología</li>
+        <li>Neurología</li>
+      </ul>
+    </section>
+
+    <section id="turnos" class="container turnos">
+      <h3>Turnos online</h3>
+      <p>Reservá un turno con nuestro sistema en línea. Completa el formulario para continuar.</p>
+      <form id="turno-form" aria-label="Formulario de solicitud de turnos">
+        <div class="form-row">
+          <label for="nombre">Nombre y apellido</label>
+          <input id="nombre" name="nombre" type="text" required>
+        </div>
+        <div class="form-row">
+          <label for="dni">DNI</label>
+          <input id="dni" name="dni" type="text" inputmode="numeric" required>
+        </div>
+        <div class="form-row">
+          <label for="especialidad-select">Especialidad</label>
+          <select id="especialidad-select" name="especialidad" required>
+            <option value="">Seleccioná...</option>
+            <option>Cardiología</option>
+            <option>Pediatría</option>
+            <option>Traumatología</option>
+            <option>Ginecología</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="fecha">Fecha preferida</label>
+          <input id="fecha" name="fecha" type="date" required>
+        </div>
+        <div class="form-row form-actions">
+          <button type="submit" class="btn btn-primary">Solicitar</button>
+          <button type="button" id="clear-form" class="btn btn-secondary">Limpiar</button>
+        </div>
+        <p id="turno-message" role="status" aria-live="polite" class="visually-hidden"></p>
+      </form>
+    </section>
+
+    <section id="noticias" class="container noticias">
+      <h3>Últimas noticias</h3>
+      <ul id="news-list" class="news-list">
+        <!-- Rellenado dinámicamente por JavaScript -->
+      </ul>
+    </section>
+
+    <section id="contacto" class="container contacto">
+      <h3>Contacto y ubicación</h3>
+      <div class="contact-grid">
+        <address>
+          <strong>Hospital San Martín</strong><br>
+          Av. Ejemplo 1234, Ciudad<br>
+          Tel: <a href="tel:+541112345678">(011) 1234-5678</a><br>
+          Email: <a href="mailto:info@hospital-sm.example">info@hospital-sm.example</a>
+        </address>
+        <div class="map" aria-hidden="true">
+          <img src="Ubicacion.jpg" alt="Mapa de ubicación" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Hospital San Martín — Todos los derechos reservados.</p>
+      <ul class="footer-links">
+        <li><a href="#">Aviso legal</a></li>
+        <li><a href="#">Política de privacidad</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

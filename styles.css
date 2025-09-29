@@ -1,0 +1,86 @@
+:root{
+  --primary:#0077b6;
+  --accent:#00b4d8;
+  --muted:#666;
+  --bg:#f6f9fb;
+  --card:#fff;
+  --emergency:#e63946;
+  --radius:12px;
+  --container:1100px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color:#122;}
+img{max-width:100%;height:auto;display:block}
+.container{max-width:var(--container);margin:0 auto;padding:1rem}
+.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+
+/* Header */
+.site-header{background:linear-gradient(180deg,#fff 0%, #f1f7fb 100%);box-shadow:0 2px 6px rgba(0,0,0,0.06);}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:0.8rem}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:inherit}
+.logo{width:56px;height:56px;object-fit:cover;border-radius:8px;background:#e9eef3}
+.brand-text h1{font-size:1.1rem;margin:0}
+.brand-text .tag{font-size:.8rem;color:var(--muted);margin:0}
+
+.main-nav{margin-left:auto}
+#nav-toggle{display:none;background:none;border:0;font-size:1.2rem}
+.nav-list{display:flex;flex-direction:row;list-style:none;gap:1rem;margin:0;padding:0}
+.nav-list a{text-decoration:none;color:inherit;padding:.4rem .6rem;border-radius:8px}
+.nav-list a:hover{background:#eef6fb}
+
+.header-cta{display:flex;gap:.5rem;margin-left:1rem}
+.btn{display:inline-block;padding:.5rem .9rem;border-radius:10px;text-decoration:none;border:0;cursor:pointer}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-secondary{background:#eef6fb;color:var(--primary)}
+.btn-emergency{background:var(--emergency);color:#fff}
+
+/* Hero */
+.hero{padding:2rem 0}
+.hero-grid{display:grid;grid-template-columns:1fr 420px;gap:1.5rem;align-items:center}
+.hero-copy h2{font-size:2rem;margin:0 0 .5rem}
+.hero-actions{display:flex;gap:.7rem;margin-top:1rem}
+
+/* Servicios en fila */
+.servicios .cards{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between;margin-top:1rem}
+.card{background:var(--card);padding:1rem;border-radius:12px;box-shadow:0 4px 12px rgba(12,34,56,0.06);flex:1 1 220px;min-width:200px}
+.card h4{margin:0 0 .4rem}
+
+/* Especialidades en fila */
+.list-specialties{display:flex;flex-direction:row;gap:1rem;flex-wrap:wrap;padding:0;list-style:none}
+.list-specialties li{background:#fff;padding:.5rem .8rem;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,0.04)}
+
+/* Turnos form */
+.turnos form{background:var(--card);padding:1rem;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,0.05);max-width:640px}
+.form-row{display:flex;flex-direction:column;margin-bottom:.7rem}
+.form-row label{font-size:.9rem;margin-bottom:.3rem}
+.form-row input,.form-row select{padding:.5rem;border-radius:8px;border:1px solid #dfeaf2}
+.form-actions{display:flex;gap:.5rem;align-items:center}
+
+/* Noticias */
+.news-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:row;gap:.7rem;flex-wrap:wrap}
+.news-list li{background:#fff;padding:.8rem;border-radius:10px;flex:1 1 220px}
+
+/* Contacto */
+.contact-grid{display:grid;grid-template-columns:1fr 360px;gap:1rem;align-items:center}
+.map img{border-radius:8px}
+
+/* Footer */
+.site-footer{background:#072A40;color:#fff;padding:1rem}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.footer-links{list-style:none;display:flex;gap:.6rem;margin:0;padding:0}
+.footer-links a{color:rgba(255,255,255,0.85);text-decoration:none}
+
+/* Toast */
+.toast{position:fixed;right:1rem;bottom:1rem;background:#022f40;color:#fff;padding:.7rem 1rem;border-radius:8px;display:none}
+
+/* Responsive */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  #nav-toggle{display:inline-block}
+  .nav-list{position:absolute;right:1rem;top:68px;background:#fff;padding:.8rem;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,0.08);flex-direction:column;display:none}
+  .nav-list.show{display:flex}
+}
+
+/* Small tweaks */
+:focus{outline:3px solid rgba(0,123,255,0.18);outline-offset:3px}
